@@ -2,7 +2,7 @@ public class ModeloModerado implements EstrategiaRisco {
 
     @Override
     public double calcularRisco(DadosCliente dados) {
-        // Exemplo: equilíbrio entre renda, patrimônio, idade e tolerância
+    
         double base = 0.5 * dados.getToleranciaRisco()
                     + 0.3 * dados.getExperienciaEmAnos()
                     + 0.0003 * dados.getRendaMensal()
